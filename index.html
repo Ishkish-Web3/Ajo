@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b7a4b">
+  <meta name="description" content="Ajo is a savings circle app: save with people you trust and get paid on your turn. Demo build, test funds only.">
+  <title>Ajo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="stage">
+    <aside class="brandpanel" aria-label="About Ajo">
+      <div class="bp-logo"><span class="wordmark">Aj<span class="wm-o">o</span></span></div>
+      <h1>Save together. <span>Get paid on your turn.</span></h1>
+      <p>Ajo is the savings circle Nigerians already trust, with the rules enforced by a smart contract instead of one person holding the cash.</p>
+      <ol class="bp-steps">
+        <li><span><b>Everyone pays the same amount</b>Each round, on the same day.</span></li>
+        <li><span><b>One member takes the whole pot</b>In a random order drawn when the circle starts.</span></li>
+        <li><span><b>A security deposit protects the group</b>It covers a missed payment and comes back at the end.</span></li>
+      </ol>
+      <span class="bp-net">Demo build · test funds only</span>
+    </aside>
+    <main class="device" id="ajo-root" aria-label="Ajo app">
+      <noscript>Ajo needs JavaScript to run.</noscript>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/chain.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+      window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    }
+  </script>
+</body>
+</html>
